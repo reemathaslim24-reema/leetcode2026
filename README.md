@@ -64,6 +64,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0496-next-greater-element-i](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0503-next-greater-element-ii) |
 | [0704-binary-search](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0704-binary-search) |
+| [0739-daily-temperatures](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0739-daily-temperatures) |
 | [0875-koko-eating-bananas](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0875-koko-eating-bananas) |
 | [0904-fruit-into-baskets](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0904-fruit-into-baskets) |
 | [1004-max-consecutive-ones-iii](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/1004-max-consecutive-ones-iii) |
@@ -124,9 +125,11 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0496-next-greater-element-i](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0503-next-greater-element-ii) |
+| [0739-daily-temperatures](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0739-daily-temperatures) |
 ## Monotonic Stack
 |  |
 | ------- |
 | [0496-next-greater-element-i](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0503-next-greater-element-ii) |
+| [0739-daily-temperatures](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0739-daily-temperatures) |
 <!---LeetCode Topics End-->
