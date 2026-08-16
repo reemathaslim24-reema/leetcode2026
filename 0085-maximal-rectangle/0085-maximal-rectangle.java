@@ -66,10 +66,8 @@ class Solution {
 
                 maxArea = Math.max(maxArea, area);
             }
-
-            if (i < heights.length) {
                 stack.push(i);
-            }
+            
         }
 
         return maxArea;
