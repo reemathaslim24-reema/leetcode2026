@@ -24,6 +24,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0567-permutation-in-string](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0567-permutation-in-string) |
 | [0647-palindromic-substrings](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0647-palindromic-substrings) |
 | [0844-backspace-string-compare](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0844-backspace-string-compare) |
+| [1047-remove-all-adjacent-duplicates-in-string](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -147,6 +148,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0739-daily-temperatures](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0739-daily-temperatures) |
 | [0844-backspace-string-compare](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0844-backspace-string-compare) |
 | [0901-online-stock-span](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0901-online-stock-span) |
+| [1047-remove-all-adjacent-duplicates-in-string](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 ## Monotonic Stack
 |  |
 | ------- |
