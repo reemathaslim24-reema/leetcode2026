@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0283-move-zeroes](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0283-move-zeroes) |
 | [0567-permutation-in-string](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0567-permutation-in-string) |
 | [0647-palindromic-substrings](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0647-palindromic-substrings) |
+| [0844-backspace-string-compare](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0844-backspace-string-compare) |
 ## String
 |  |
 | ------- |
@@ -22,6 +23,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0438-find-all-anagrams-in-a-string](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0438-find-all-anagrams-in-a-string) |
 | [0567-permutation-in-string](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0567-permutation-in-string) |
 | [0647-palindromic-substrings](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0647-palindromic-substrings) |
+| [0844-backspace-string-compare](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0844-backspace-string-compare) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -143,6 +145,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0503-next-greater-element-ii](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0503-next-greater-element-ii) |
 | [0735-asteroid-collision](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0735-asteroid-collision) |
 | [0739-daily-temperatures](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0739-daily-temperatures) |
+| [0844-backspace-string-compare](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0844-backspace-string-compare) |
 | [0901-online-stock-span](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0901-online-stock-span) |
 ## Monotonic Stack
 |  |
@@ -165,6 +168,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0735-asteroid-collision](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0735-asteroid-collision) |
+| [0844-backspace-string-compare](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0844-backspace-string-compare) |
 ## Range Minimum/Maximum Query
 |  |
 | ------- |
