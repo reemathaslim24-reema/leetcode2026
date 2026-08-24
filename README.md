@@ -18,6 +18,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0005-longest-palindromic-substring](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0005-longest-palindromic-substring) |
+| [0020-valid-parentheses](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0020-valid-parentheses) |
 | [0224-basic-calculator](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0224-basic-calculator) |
 | [0227-basic-calculator-ii](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0227-basic-calculator-ii) |
 | [0438-find-all-anagrams-in-a-string](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0438-find-all-anagrams-in-a-string) |
@@ -139,6 +140,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Stack
 |  |
 | ------- |
+| [0020-valid-parentheses](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0020-valid-parentheses) |
 | [0084-largest-rectangle-in-histogram](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0084-largest-rectangle-in-histogram) |
 | [0085-maximal-rectangle](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0085-maximal-rectangle) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0150-evaluate-reverse-polish-notation) |
@@ -184,4 +186,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0224-basic-calculator](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0224-basic-calculator) |
+## Bracket Sequences
+|  |
+| ------- |
+| [0020-valid-parentheses](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0020-valid-parentheses) |
 <!---LeetCode Topics End-->
