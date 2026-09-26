@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0005-longest-palindromic-substring) |
 | [0011-container-with-most-water](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0011-container-with-most-water) |
+| [0075-sort-colors](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0075-sort-colors) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0234-palindrome-linked-list](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0234-palindrome-linked-list) |
 | [0283-move-zeroes](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0283-move-zeroes) |
@@ -69,6 +70,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0035-search-insert-position](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0035-search-insert-position) |
 | [0053-maximum-subarray](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0053-maximum-subarray) |
 | [0074-search-a-2d-matrix](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0074-search-a-2d-matrix) |
+| [0075-sort-colors](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0075-sort-colors) |
 | [0084-largest-rectangle-in-histogram](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0084-largest-rectangle-in-histogram) |
 | [0085-maximal-rectangle](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0085-maximal-rectangle) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0150-evaluate-reverse-polish-notation) |
@@ -124,6 +126,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sorting
 |  |
 | ------- |
+| [0075-sort-colors](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0075-sort-colors) |
 | [0169-majority-element](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0169-majority-element) |
 | [1552-magnetic-force-between-two-balls](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/1552-magnetic-force-between-two-balls) |
 ## Greedy
@@ -244,4 +247,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0169-majority-element) |
+## Quicksort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0075-sort-colors) |
+## Bubble Sort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0075-sort-colors) |
 <!---LeetCode Topics End-->
