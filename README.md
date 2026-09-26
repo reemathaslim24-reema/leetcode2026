@@ -9,6 +9,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0005-longest-palindromic-substring](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0005-longest-palindromic-substring) |
 | [0011-container-with-most-water](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0011-container-with-most-water) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0234-palindrome-linked-list](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0234-palindrome-linked-list) |
 | [0283-move-zeroes](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0283-move-zeroes) |
 | [0567-permutation-in-string](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0567-permutation-in-string) |
 | [0647-palindromic-substrings](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0647-palindromic-substrings) |
@@ -154,6 +155,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0150-evaluate-reverse-polish-notation](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0224-basic-calculator](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0224-basic-calculator) |
 | [0227-basic-calculator-ii](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0227-basic-calculator-ii) |
+| [0234-palindrome-linked-list](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0234-palindrome-linked-list) |
 | [0496-next-greater-element-i](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0503-next-greater-element-ii) |
 | [0735-asteroid-collision](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0735-asteroid-collision) |
@@ -197,6 +199,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0021-merge-two-sorted-lists](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0021-merge-two-sorted-lists) |
 | [0224-basic-calculator](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0224-basic-calculator) |
+| [0234-palindrome-linked-list](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0234-palindrome-linked-list) |
 ## Bracket Sequences
 |  |
 | ------- |
@@ -228,4 +231,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0021-merge-two-sorted-lists](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0021-merge-two-sorted-lists) |
+| [0234-palindrome-linked-list](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0234-palindrome-linked-list) |
 <!---LeetCode Topics End-->
