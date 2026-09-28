@@ -30,6 +30,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0227-basic-calculator-ii](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0227-basic-calculator-ii) |
 | [0242-valid-anagram](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0242-valid-anagram) |
 | [0344-reverse-string](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0344-reverse-string) |
+| [0387-first-unique-character-in-a-string](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0387-first-unique-character-in-a-string) |
 | [0438-find-all-anagrams-in-a-string](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0438-find-all-anagrams-in-a-string) |
 | [0567-permutation-in-string](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0567-permutation-in-string) |
 | [0647-palindromic-substrings](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0647-palindromic-substrings) |
@@ -56,6 +57,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0169-majority-element](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0169-majority-element) |
 | [0242-valid-anagram](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0268-missing-number) |
+| [0387-first-unique-character-in-a-string](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0387-first-unique-character-in-a-string) |
 | [0438-find-all-anagrams-in-a-string](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0438-find-all-anagrams-in-a-string) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0496-next-greater-element-i](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0496-next-greater-element-i) |
@@ -260,6 +262,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0169-majority-element) |
+| [0387-first-unique-character-in-a-string](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0387-first-unique-character-in-a-string) |
 ## Boyer–Moore Majority Vote Algorithm
 |  |
 | ------- |
@@ -276,4 +279,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0268-missing-number](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0268-missing-number) |
+## Queue
+|  |
+| ------- |
+| [0387-first-unique-character-in-a-string](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0387-first-unique-character-in-a-string) |
 <!---LeetCode Topics End-->
