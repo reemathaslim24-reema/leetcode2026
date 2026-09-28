@@ -26,6 +26,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0020-valid-parentheses](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0020-valid-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0032-longest-valid-parentheses) |
 | [0125-valid-palindrome](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0125-valid-palindrome) |
+| [0205-isomorphic-strings](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0205-isomorphic-strings) |
 | [0224-basic-calculator](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0224-basic-calculator) |
 | [0227-basic-calculator-ii](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0227-basic-calculator-ii) |
 | [0242-valid-anagram](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0242-valid-anagram) |
@@ -55,6 +56,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0001-two-sum](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0001-two-sum) |
 | [0003-longest-substring-without-repeating-characters](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0169-majority-element](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0169-majority-element) |
+| [0205-isomorphic-strings](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0205-isomorphic-strings) |
 | [0242-valid-anagram](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0268-missing-number) |
 | [0387-first-unique-character-in-a-string](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0387-first-unique-character-in-a-string) |
