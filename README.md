@@ -9,6 +9,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0005-longest-palindromic-substring](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0005-longest-palindromic-substring) |
 | [0011-container-with-most-water](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0011-container-with-most-water) |
 | [0075-sort-colors](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0075-sort-colors) |
+| [0125-valid-palindrome](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0125-valid-palindrome) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0189-rotate-array](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0189-rotate-array) |
 | [0234-palindrome-linked-list](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0234-palindrome-linked-list) |
@@ -23,6 +24,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0005-longest-palindromic-substring](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0005-longest-palindromic-substring) |
 | [0020-valid-parentheses](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0020-valid-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0032-longest-valid-parentheses) |
+| [0125-valid-palindrome](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0125-valid-palindrome) |
 | [0224-basic-calculator](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0224-basic-calculator) |
 | [0227-basic-calculator-ii](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0227-basic-calculator-ii) |
 | [0438-find-all-anagrams-in-a-string](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0438-find-all-anagrams-in-a-string) |
