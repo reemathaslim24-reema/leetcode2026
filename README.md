@@ -27,6 +27,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0125-valid-palindrome](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0125-valid-palindrome) |
 | [0224-basic-calculator](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0224-basic-calculator) |
 | [0227-basic-calculator-ii](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0227-basic-calculator-ii) |
+| [0242-valid-anagram](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0242-valid-anagram) |
 | [0438-find-all-anagrams-in-a-string](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0438-find-all-anagrams-in-a-string) |
 | [0567-permutation-in-string](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0567-permutation-in-string) |
 | [0647-palindromic-substrings](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0647-palindromic-substrings) |
@@ -51,6 +52,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0001-two-sum](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0001-two-sum) |
 | [0003-longest-substring-without-repeating-characters](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0169-majority-element](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0169-majority-element) |
+| [0242-valid-anagram](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0268-missing-number) |
 | [0438-find-all-anagrams-in-a-string](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0438-find-all-anagrams-in-a-string) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
@@ -139,6 +141,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0075-sort-colors](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0075-sort-colors) |
 | [0169-majority-element](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0169-majority-element) |
+| [0242-valid-anagram](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0268-missing-number) |
 | [1552-magnetic-force-between-two-balls](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/1552-magnetic-force-between-two-balls) |
 ## Greedy
