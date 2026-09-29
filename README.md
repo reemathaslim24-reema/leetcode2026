@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0005-longest-palindromic-substring) |
 | [0011-container-with-most-water](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0011-container-with-most-water) |
+| [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0075-sort-colors](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0075-sort-colors) |
 | [0125-valid-palindrome](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0125-valid-palindrome) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0167-two-sum-ii-input-array-is-sorted) |
@@ -25,6 +26,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0005-longest-palindromic-substring](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0005-longest-palindromic-substring) |
 | [0014-longest-common-prefix](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0014-longest-common-prefix) |
 | [0020-valid-parentheses](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0020-valid-parentheses) |
+| [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0032-longest-valid-parentheses](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0032-longest-valid-parentheses) |
 | [0125-valid-palindrome](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0125-valid-palindrome) |
 | [0205-isomorphic-strings](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0205-isomorphic-strings) |
@@ -291,4 +293,20 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0014-longest-common-prefix](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0014-longest-common-prefix) |
+## String Matching
+|  |
+| ------- |
+| [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+## Z Algorithm
+|  |
+| ------- |
+| [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+## Knuth–Morris–Pratt Algorithm
+|  |
+| ------- |
+| [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+## Boyer–Moore String-Search Algorithm
+|  |
+| ------- |
+| [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 <!---LeetCode Topics End-->
