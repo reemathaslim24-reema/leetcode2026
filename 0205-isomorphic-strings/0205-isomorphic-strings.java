@@ -9,10 +9,10 @@ class Solution {
             char a=s.charAt(i);
             char b=t.charAt(i);
 
-            while(mapS.containsKey(a) && mapS.get(a)!=b){
+            if(mapS.containsKey(a) && mapS.get(a)!=b){
                 return false;
             }
-            while(mapT.containsKey(b)&& mapT.get(b)!=a){
+            if(mapT.containsKey(b)&& mapT.get(b)!=a){
                 return false;
             }
             mapS.put(a,b);
