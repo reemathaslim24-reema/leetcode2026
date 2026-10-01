@@ -238,6 +238,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0021-merge-two-sorted-lists](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0021-merge-two-sorted-lists) |
+| [0206-reverse-linked-list](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0206-reverse-linked-list) |
 | [0224-basic-calculator](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0224-basic-calculator) |
 | [0234-palindrome-linked-list](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0234-palindrome-linked-list) |
 ## Bracket Sequences
@@ -272,6 +273,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0021-merge-two-sorted-lists](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0021-merge-two-sorted-lists) |
 | [0083-remove-duplicates-from-sorted-list](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0083-remove-duplicates-from-sorted-list) |
+| [0206-reverse-linked-list](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0206-reverse-linked-list) |
 | [0234-palindrome-linked-list](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0234-palindrome-linked-list) |
 | [0876-middle-of-the-linked-list](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0876-middle-of-the-linked-list) |
 ## Counting
