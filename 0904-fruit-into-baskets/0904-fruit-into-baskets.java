@@ -8,15 +8,16 @@ class Solution {
 
             while(map.size()>2){
                 map.put(nums[left],map.get(nums[left])-1);
-               
-            
-            if(map.get(nums[left])==0){
-                map.remove(nums[left]);
-            }
-            left++;
+
+                if(map.get(nums[left])==0){
+                    map.remove(nums[left]);
+                }
+                left++;
+                
+
             }
             max=Math.max(max,r-left+1);
-            }
-        return max;                                                                         
+        }
+        return max;
     }
 }
