@@ -58,6 +58,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0152-maximum-product-subarray](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0152-maximum-product-subarray) |
 | [0410-split-array-largest-sum](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0410-split-array-largest-sum) |
 | [0647-palindromic-substrings](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0647-palindromic-substrings) |
+| [1749-maximum-absolute-sum-of-any-subarray](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/1749-maximum-absolute-sum-of-any-subarray) |
 ## Hash Table
 |  |
 | ------- |
@@ -129,6 +130,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1250-check-if-it-is-a-good-array](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/1250-check-if-it-is-a-good-array) |
 | [1482-minimum-number-of-days-to-make-m-bouquets](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/1482-minimum-number-of-days-to-make-m-bouquets) |
 | [1552-magnetic-force-between-two-balls](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/1552-magnetic-force-between-two-balls) |
+| [1749-maximum-absolute-sum-of-any-subarray](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/1749-maximum-absolute-sum-of-any-subarray) |
 | [1870-minimum-speed-to-arrive-on-time](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/1870-minimum-speed-to-arrive-on-time) |
 | [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/2461-maximum-sum-of-distinct-subarrays-with-length-k) |
 ## Binary Search
