@@ -78,6 +78,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0209-minimum-size-subarray-sum](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0209-minimum-size-subarray-sum) |
 | [0438-find-all-anagrams-in-a-string](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0438-find-all-anagrams-in-a-string) |
 | [0567-permutation-in-string](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0567-permutation-in-string) |
 | [0904-fruit-into-baskets](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0904-fruit-into-baskets) |
@@ -104,6 +105,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0169-majority-element](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0169-majority-element) |
 | [0189-rotate-array](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0189-rotate-array) |
+| [0209-minimum-size-subarray-sum](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0209-minimum-size-subarray-sum) |
 | [0240-search-a-2d-matrix-ii](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0240-search-a-2d-matrix-ii) |
 | [0268-missing-number](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0283-move-zeroes) |
@@ -135,6 +137,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0162-find-peak-element](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0162-find-peak-element) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0209-minimum-size-subarray-sum](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0209-minimum-size-subarray-sum) |
 | [0240-search-a-2d-matrix-ii](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0240-search-a-2d-matrix-ii) |
 | [0268-missing-number](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0268-missing-number) |
 | [0410-split-array-largest-sum](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0410-split-array-largest-sum) |
@@ -172,6 +175,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Prefix Sum
 |  |
 | ------- |
+| [0209-minimum-size-subarray-sum](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0209-minimum-size-subarray-sum) |
 | [0410-split-array-largest-sum](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0410-split-array-largest-sum) |
 | [1004-max-consecutive-ones-iii](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/1004-max-consecutive-ones-iii) |
 ## Divide and Conquer
