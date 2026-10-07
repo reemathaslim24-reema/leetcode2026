@@ -111,6 +111,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0169-majority-element](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0169-majority-element) |
 | [0189-rotate-array](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0189-rotate-array) |
 | [0209-minimum-size-subarray-sum](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0209-minimum-size-subarray-sum) |
+| [0238-product-of-array-except-self](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0238-product-of-array-except-self) |
 | [0240-search-a-2d-matrix-ii](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0240-search-a-2d-matrix-ii) |
 | [0268-missing-number](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0283-move-zeroes) |
@@ -185,6 +186,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0209-minimum-size-subarray-sum](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0209-minimum-size-subarray-sum) |
+| [0238-product-of-array-except-self](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0238-product-of-array-except-self) |
 | [0410-split-array-largest-sum](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0410-split-array-largest-sum) |
 | [0724-find-pivot-index](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0724-find-pivot-index) |
 | [1004-max-consecutive-ones-iii](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/1004-max-consecutive-ones-iii) |
