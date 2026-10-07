@@ -119,6 +119,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0485-max-consecutive-ones](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0485-max-consecutive-ones) |
 | [0496-next-greater-element-i](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0503-next-greater-element-ii) |
+| [0622-design-circular-queue](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0622-design-circular-queue) |
 | [0704-binary-search](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0704-binary-search) |
 | [0735-asteroid-collision](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0735-asteroid-collision) |
 | [0739-daily-temperatures](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0739-daily-temperatures) |
@@ -233,6 +234,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Design
 |  |
 | ------- |
+| [0622-design-circular-queue](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0622-design-circular-queue) |
 | [0901-online-stock-span](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0901-online-stock-span) |
 ## Data Stream
 |  |
@@ -291,6 +293,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0206-reverse-linked-list](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0206-reverse-linked-list) |
 | [0234-palindrome-linked-list](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0234-palindrome-linked-list) |
 | [0328-odd-even-linked-list](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0328-odd-even-linked-list) |
+| [0622-design-circular-queue](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0622-design-circular-queue) |
 | [0876-middle-of-the-linked-list](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0876-middle-of-the-linked-list) |
 ## Counting
 |  |
@@ -319,6 +322,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0387-first-unique-character-in-a-string](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0387-first-unique-character-in-a-string) |
+| [0622-design-circular-queue](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0622-design-circular-queue) |
 ## Trie
 |  |
 | ------- |
