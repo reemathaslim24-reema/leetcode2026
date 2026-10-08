@@ -73,6 +73,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0438-find-all-anagrams-in-a-string](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0438-find-all-anagrams-in-a-string) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0496-next-greater-element-i](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0496-next-greater-element-i) |
+| [0523-continuous-subarray-sum](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0523-continuous-subarray-sum) |
 | [0567-permutation-in-string](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0567-permutation-in-string) |
 | [0904-fruit-into-baskets](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0904-fruit-into-baskets) |
 | [0992-subarrays-with-k-different-integers](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0992-subarrays-with-k-different-integers) |
@@ -120,6 +121,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0485-max-consecutive-ones](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0485-max-consecutive-ones) |
 | [0496-next-greater-element-i](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0503-next-greater-element-ii) |
+| [0523-continuous-subarray-sum](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0523-continuous-subarray-sum) |
 | [0622-design-circular-queue](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0622-design-circular-queue) |
 | [0704-binary-search](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0704-binary-search) |
 | [0724-find-pivot-index](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0724-find-pivot-index) |
@@ -167,6 +169,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0224-basic-calculator](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0224-basic-calculator) |
 | [0227-basic-calculator-ii](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0227-basic-calculator-ii) |
 | [0268-missing-number](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0268-missing-number) |
+| [0523-continuous-subarray-sum](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0523-continuous-subarray-sum) |
 | [1250-check-if-it-is-a-good-array](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/1250-check-if-it-is-a-good-array) |
 ## Sorting
 |  |
@@ -188,6 +191,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0209-minimum-size-subarray-sum](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0209-minimum-size-subarray-sum) |
 | [0238-product-of-array-except-self](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0238-product-of-array-except-self) |
 | [0410-split-array-largest-sum](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0410-split-array-largest-sum) |
+| [0523-continuous-subarray-sum](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0523-continuous-subarray-sum) |
 | [0724-find-pivot-index](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0724-find-pivot-index) |
 | [1004-max-consecutive-ones-iii](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/1004-max-consecutive-ones-iii) |
 ## Divide and Conquer
@@ -383,4 +387,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
+## Pigeonhole Principle
+|  |
+| ------- |
+| [0523-continuous-subarray-sum](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0523-continuous-subarray-sum) |
 <!---LeetCode Topics End-->
