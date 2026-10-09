@@ -76,6 +76,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0523-continuous-subarray-sum](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0523-continuous-subarray-sum) |
 | [0567-permutation-in-string](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0567-permutation-in-string) |
 | [0904-fruit-into-baskets](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0904-fruit-into-baskets) |
+| [0974-subarray-sums-divisible-by-k](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0974-subarray-sums-divisible-by-k) |
 | [0992-subarrays-with-k-different-integers](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0992-subarrays-with-k-different-integers) |
 | [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/2461-maximum-sum-of-distinct-subarrays-with-length-k) |
 ## Sliding Window
@@ -129,6 +130,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0739-daily-temperatures](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0739-daily-temperatures) |
 | [0875-koko-eating-bananas](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0875-koko-eating-bananas) |
 | [0904-fruit-into-baskets](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0904-fruit-into-baskets) |
+| [0974-subarray-sums-divisible-by-k](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0974-subarray-sums-divisible-by-k) |
 | [0992-subarrays-with-k-different-integers](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0992-subarrays-with-k-different-integers) |
 | [1004-max-consecutive-ones-iii](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/1004-max-consecutive-ones-iii) |
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/1011-capacity-to-ship-packages-within-d-days) |
@@ -194,6 +196,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0410-split-array-largest-sum](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0410-split-array-largest-sum) |
 | [0523-continuous-subarray-sum](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0523-continuous-subarray-sum) |
 | [0724-find-pivot-index](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0724-find-pivot-index) |
+| [0974-subarray-sums-divisible-by-k](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0974-subarray-sums-divisible-by-k) |
 | [1004-max-consecutive-ones-iii](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/1004-max-consecutive-ones-iii) |
 | [1314-matrix-block-sum](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/1314-matrix-block-sum) |
 ## Divide and Conquer
