@@ -114,6 +114,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0169-majority-element](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0169-majority-element) |
 | [0189-rotate-array](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0189-rotate-array) |
+| [0200-number-of-islands](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0200-number-of-islands) |
 | [0209-minimum-size-subarray-sum](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0209-minimum-size-subarray-sum) |
 | [0238-product-of-array-except-self](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0238-product-of-array-except-self) |
 | [0240-search-a-2d-matrix-ii](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0240-search-a-2d-matrix-ii) |
@@ -213,6 +214,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0074-search-a-2d-matrix](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0074-search-a-2d-matrix) |
 | [0085-maximal-rectangle](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0085-maximal-rectangle) |
+| [0200-number-of-islands](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0200-number-of-islands) |
 | [0240-search-a-2d-matrix-ii](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0240-search-a-2d-matrix-ii) |
 | [1314-matrix-block-sum](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/1314-matrix-block-sum) |
 ## Stack
@@ -377,6 +379,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0094-binary-tree-inorder-traversal](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0094-binary-tree-inorder-traversal) |
 | [0112-path-sum](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0112-path-sum) |
 | [0114-flatten-binary-tree-to-linked-list](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0114-flatten-binary-tree-to-linked-list) |
+| [0200-number-of-islands](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0200-number-of-islands) |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
 ## Binary Tree
 |  |
@@ -389,6 +392,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0112-path-sum](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0112-path-sum) |
+| [0200-number-of-islands](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0200-number-of-islands) |
 ## Binary Lifting
 |  |
 | ------- |
@@ -409,4 +413,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0997-find-the-town-judge](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0997-find-the-town-judge) |
+## Union-Find
+|  |
+| ------- |
+| [0200-number-of-islands](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0200-number-of-islands) |
 <!---LeetCode Topics End-->
