@@ -10,8 +10,8 @@ class Solution {
             }
             set.add(s.charAt(i));
             maxLen=Math.max(maxLen,i-left+1);
-        }
+
+        } 
         return maxLen;
-        
     }
 }
