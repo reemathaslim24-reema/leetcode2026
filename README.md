@@ -78,6 +78,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0205-isomorphic-strings](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0205-isomorphic-strings) |
 | [0242-valid-anagram](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0268-missing-number) |
+| [0347-top-k-frequent-elements](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0347-top-k-frequent-elements) |
 | [0383-ransom-note](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0383-ransom-note) |
 | [0387-first-unique-character-in-a-string](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0387-first-unique-character-in-a-string) |
 | [0424-longest-repeating-character-replacement](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0424-longest-repeating-character-replacement) |
@@ -138,6 +139,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0240-search-a-2d-matrix-ii](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0240-search-a-2d-matrix-ii) |
 | [0268-missing-number](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0283-move-zeroes) |
+| [0347-top-k-frequent-elements](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0347-top-k-frequent-elements) |
 | [0410-split-array-largest-sum](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0410-split-array-largest-sum) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0485-max-consecutive-ones](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0485-max-consecutive-ones) |
@@ -208,6 +210,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0169-majority-element](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0169-majority-element) |
 | [0242-valid-anagram](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0268-missing-number) |
+| [0347-top-k-frequent-elements](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0347-top-k-frequent-elements) |
 | [0977-squares-of-a-sorted-array](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0977-squares-of-a-sorted-array) |
 | [1552-magnetic-force-between-two-balls](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/1552-magnetic-force-between-two-balls) |
 ## Greedy
@@ -235,6 +238,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0053-maximum-subarray](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0053-maximum-subarray) |
 | [0169-majority-element](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0169-majority-element) |
 | [0240-search-a-2d-matrix-ii](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0240-search-a-2d-matrix-ii) |
+| [0347-top-k-frequent-elements](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0347-top-k-frequent-elements) |
 ## Matrix
 |  |
 | ------- |
@@ -349,6 +353,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0169-majority-element) |
+| [0347-top-k-frequent-elements](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0347-top-k-frequent-elements) |
 | [0383-ransom-note](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0383-ransom-note) |
 | [0387-first-unique-character-in-a-string](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0387-first-unique-character-in-a-string) |
 | [0992-subarrays-with-k-different-integers](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0992-subarrays-with-k-different-integers) |
@@ -447,4 +452,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0130-surrounded-regions](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0130-surrounded-regions) |
 | [0200-number-of-islands](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0200-number-of-islands) |
+## Heap (Priority Queue)
+|  |
+| ------- |
+| [0347-top-k-frequent-elements](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0347-top-k-frequent-elements) |
+## Bucket Sort
+|  |
+| ------- |
+| [0347-top-k-frequent-elements](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0347-top-k-frequent-elements) |
+## Quickselect
+|  |
+| ------- |
+| [0347-top-k-frequent-elements](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0347-top-k-frequent-elements) |
 <!---LeetCode Topics End-->
