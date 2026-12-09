@@ -76,6 +76,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0003-longest-substring-without-repeating-characters](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0013-roman-to-integer](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0013-roman-to-integer) |
 | [0049-group-anagrams](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0049-group-anagrams) |
+| [0128-longest-consecutive-sequence](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0128-longest-consecutive-sequence) |
 | [0169-majority-element](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0169-majority-element) |
 | [0205-isomorphic-strings](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0205-isomorphic-strings) |
 | [0242-valid-anagram](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0242-valid-anagram) |
@@ -128,6 +129,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0084-largest-rectangle-in-histogram](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0084-largest-rectangle-in-histogram) |
 | [0085-maximal-rectangle](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0085-maximal-rectangle) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0121-best-time-to-buy-and-sell-stock) |
+| [0128-longest-consecutive-sequence](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0128-longest-consecutive-sequence) |
 | [0130-surrounded-regions](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0130-surrounded-regions) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0152-maximum-product-subarray](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0152-maximum-product-subarray) |
@@ -456,6 +458,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Union-Find
 |  |
 | ------- |
+| [0128-longest-consecutive-sequence](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0128-longest-consecutive-sequence) |
 | [0130-surrounded-regions](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0130-surrounded-regions) |
 | [0200-number-of-islands](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0200-number-of-islands) |
 ## Heap (Priority Queue)
