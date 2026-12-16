@@ -167,6 +167,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/1011-capacity-to-ship-packages-within-d-days) |
 | [1250-check-if-it-is-a-good-array](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/1250-check-if-it-is-a-good-array) |
 | [1314-matrix-block-sum](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/1314-matrix-block-sum) |
+| [1381-design-a-stack-with-increment-operation](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/1381-design-a-stack-with-increment-operation) |
 | [1482-minimum-number-of-days-to-make-m-bouquets](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/1482-minimum-number-of-days-to-make-m-bouquets) |
 | [1552-magnetic-force-between-two-balls](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/1552-magnetic-force-between-two-balls) |
 | [1749-maximum-absolute-sum-of-any-subarray](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/1749-maximum-absolute-sum-of-any-subarray) |
@@ -284,6 +285,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0901-online-stock-span](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0901-online-stock-span) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
+| [1381-design-a-stack-with-increment-operation](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/1381-design-a-stack-with-increment-operation) |
 | [1544-make-the-string-great](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/1544-make-the-string-great) |
 | [2696-minimum-string-length-after-removing-substrings](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/2696-minimum-string-length-after-removing-substrings) |
 ## Monotonic Stack
@@ -304,6 +306,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0232-implement-queue-using-stacks](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0232-implement-queue-using-stacks) |
 | [0622-design-circular-queue](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0622-design-circular-queue) |
 | [0901-online-stock-span](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0901-online-stock-span) |
+| [1381-design-a-stack-with-increment-operation](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/1381-design-a-stack-with-increment-operation) |
 ## Data Stream
 |  |
 | ------- |
