@@ -20,6 +20,9 @@ while(!q1.isEmpty()){
     }
     
     public int pop() {
+
+    
+    
        return q1.poll();  
     }
     
