@@ -157,6 +157,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0503-next-greater-element-ii](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0503-next-greater-element-ii) |
 | [0523-continuous-subarray-sum](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0523-continuous-subarray-sum) |
 | [0622-design-circular-queue](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0622-design-circular-queue) |
+| [0641-design-circular-deque](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0641-design-circular-deque) |
 | [0704-binary-search](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0704-binary-search) |
 | [0724-find-pivot-index](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0724-find-pivot-index) |
 | [0735-asteroid-collision](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0735-asteroid-collision) |
@@ -319,6 +320,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0225-implement-stack-using-queues](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0225-implement-stack-using-queues) |
 | [0232-implement-queue-using-stacks](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0232-implement-queue-using-stacks) |
 | [0622-design-circular-queue](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0622-design-circular-queue) |
+| [0641-design-circular-deque](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0641-design-circular-deque) |
 | [0901-online-stock-span](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0901-online-stock-span) |
 | [1381-design-a-stack-with-increment-operation](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/1381-design-a-stack-with-increment-operation) |
 ## Data Stream
@@ -383,6 +385,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0234-palindrome-linked-list](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0234-palindrome-linked-list) |
 | [0328-odd-even-linked-list](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0328-odd-even-linked-list) |
 | [0622-design-circular-queue](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0622-design-circular-queue) |
+| [0641-design-circular-deque](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0641-design-circular-deque) |
 | [0876-middle-of-the-linked-list](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0876-middle-of-the-linked-list) |
 ## Counting
 |  |
@@ -415,6 +418,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0232-implement-queue-using-stacks](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0232-implement-queue-using-stacks) |
 | [0387-first-unique-character-in-a-string](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0387-first-unique-character-in-a-string) |
 | [0622-design-circular-queue](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0622-design-circular-queue) |
+| [0641-design-circular-deque](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0641-design-circular-deque) |
 ## Trie
 |  |
 | ------- |
