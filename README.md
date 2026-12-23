@@ -16,6 +16,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0042-trapping-rain-water](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0042-trapping-rain-water) |
 | [0075-sort-colors](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0075-sort-colors) |
 | [0125-valid-palindrome](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0125-valid-palindrome) |
+| [0142-linked-list-cycle-ii](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0142-linked-list-cycle-ii) |
 | [0143-reorder-list](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0143-reorder-list) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0189-rotate-array](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0189-rotate-array) |
@@ -82,6 +83,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0013-roman-to-integer](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0013-roman-to-integer) |
 | [0049-group-anagrams](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0049-group-anagrams) |
 | [0128-longest-consecutive-sequence](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0128-longest-consecutive-sequence) |
+| [0142-linked-list-cycle-ii](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0142-linked-list-cycle-ii) |
 | [0169-majority-element](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0169-majority-element) |
 | [0205-isomorphic-strings](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0205-isomorphic-strings) |
 | [0242-valid-anagram](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0242-valid-anagram) |
@@ -383,6 +385,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0083-remove-duplicates-from-sorted-list](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0083-remove-duplicates-from-sorted-list) |
 | [0092-reverse-linked-list-ii](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0092-reverse-linked-list-ii) |
 | [0114-flatten-binary-tree-to-linked-list](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0114-flatten-binary-tree-to-linked-list) |
+| [0142-linked-list-cycle-ii](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0142-linked-list-cycle-ii) |
 | [0143-reorder-list](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0143-reorder-list) |
 | [0206-reverse-linked-list](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0206-reverse-linked-list) |
 | [0234-palindrome-linked-list](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0234-palindrome-linked-list) |
@@ -511,4 +514,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0347-top-k-frequent-elements](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0347-top-k-frequent-elements) |
+## Floyd's Cycle Finding Algorithm
+|  |
+| ------- |
+| [0142-linked-list-cycle-ii](https://github.com/reemathaslim24-reema/leetcode2026/tree/master/0142-linked-list-cycle-ii) |
 <!---LeetCode Topics End-->
