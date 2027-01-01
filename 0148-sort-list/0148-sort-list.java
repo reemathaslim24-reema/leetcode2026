@@ -43,11 +43,14 @@ class Solution {
 
         if (left != null) {
             temp.next = left;
+            temp=temp.next;
         }
 
         if (right != null) {
             temp.next = right;
+            temp=temp.next;
         }
+
 
         return dummy.next;
     }
